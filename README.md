@@ -15,7 +15,7 @@ On 5 randomly generated rough terrains (maximum bump height 0.1 m), a 15 s trot:
 
 On harder terrain (0.15 m) the baseline still fell on 5 of 5, and the leveling controller fell on 2 of 5. Full tables, method and caveats are in [RESULTS.md](RESULTS.md).
 
-![Gain sweep](gain_sweep.png)
+![Gain sweep](results/gain_sweep.png)
 
 ## What is in the notebook
 
@@ -78,11 +78,10 @@ To redraw the figures from the printed results: `python make_figures.py`.
 ├── Quadruped_Terrain_Nav_Project.ipynb   # the simulation and experiments
 ├── README.md
 ├── RESULTS.md                            # results report
-├── make_figures.py                       # redraws the figures in results/
-├── requirements.txt
+├── per_terrain.png                       
+├── gain_sweep.png
 └── results/
-    ├── gain_sweep.png
-    └── per_terrain.png
+
 ```
 
 ## Limitations
@@ -93,7 +92,7 @@ To redraw the figures from the printed results: `python make_figures.py`.
 - The correction range is capped, and the 0.15 m terrain exposed failures that this controller does not handle yet.
 - Gait and controller parameters were tuned by hand.
 
-## Ideas for future work
+## To be implemented:
 
 - Raise or tune the correction limit and test higher gains on the harder terrain
 - Add a derivative term and heading (yaw) feedback
@@ -101,15 +100,3 @@ To redraw the figures from the printed results: `python make_figures.py`.
 - Plan foot placement with inverse kinematics instead of joint-angle gaits
 - Try other terrains (slopes, steps) and other gaits
 
-## Acknowledgements
-
-- [PyBullet](https://pybullet.org) physics engine and the Laikago model from `pybullet_data`.
-- Developed with AI assistance (Claude) for code scaffolding, debugging and explanations; all experiments were run by the author.
-
-## Author
-
-Kaashika Chopra
-
-## License
-
-Add a licence of your choice (for example MIT) before publishing.

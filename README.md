@@ -15,7 +15,7 @@ On 5 randomly generated rough terrains (maximum bump height 0.1 m), a 15 s trot:
 
 On harder terrain (0.15 m) the baseline still fell on 5 of 5, and the leveling controller fell on 2 of 5. Full tables, method and caveats are in [RESULTS.md](RESULTS.md).
 
-![Gain sweep](results/gain_sweep.png)
+![Gain sweep](gain_sweep.png)
 
 ## What is in the notebook
 

@@ -2,7 +2,7 @@
 
 A simulated Unitree Laikago quadruped learns to trot over uneven terrain. The project builds a diagonal trot gait from scratch, shows that it falls over on rough ground, and then adds a simple attitude-feedback ("leveling") controller that keeps it upright.
 
-<!-- Add a short screen recording or GIF of the robot walking here, for example: ![demo](results/demo.gif) -->
+![demo](results/levelling.gif) -->
 
 ## Key result
 
